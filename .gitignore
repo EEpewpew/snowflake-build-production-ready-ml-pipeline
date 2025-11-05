@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS/Linux/Windows noise
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+.env/
+.venv/
+venv/
+ENV/
+
+# Snowflake credentials (do NOT commit)
+*.snowflake_credentials
+*.secret
+
+# VSCode
+.vscode/
